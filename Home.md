@@ -25,15 +25,21 @@ Instructions
 
 ### Usage
 
-    <?php
 
-    require_once 'PATH/TO/Widgetfy/autoload.php';
-    if (($embed = Phata\Widgetfy::translate($link)) != NULL) {
-        $code = $embed['html'];
-        // display the embed code the way you like
-    }
+```php     
 
-    ?>
+<?php
+
+require_once 'PATH/TO/Widgetfy/autoload.php';
+if (($embed = Phata\Widgetfy::translate($link)) != NULL) {
+    $code = $embed['html'];
+    // display the embed code the way you like
+}
+
+?>
+
+```
+
 
 ### Licence
 
