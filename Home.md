@@ -14,10 +14,10 @@ If you want to use in a production environment, please be careful.
 
 ### Roadmap to 1.0
 
- 1. Provide easier API interface.
- 2. Allow explicitly specify the video output width.
- 3. Provide responsive friendly embed.
- 4. Review and correct phpdoc comments.
+- [ ] Provide easier API interface.
+- [ ] Allow explicitly specify the video output width.
+- [ ] Provide responsive friendly embed.
+- [ ] Review and correct phpdoc comments.
 
 
 Instructions
