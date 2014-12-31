@@ -27,8 +27,8 @@ Instructions
 
     <?php
 
-    require 'PATH/TO/Widgetfy/autoload.php';
-    if (($embed = Phata\Widgetfy\Site::translate($link)) != NULL) {
+    require_once 'PATH/TO/Widgetfy/autoload.php';
+    if (($embed = Phata\Widgetfy::translate($link)) != NULL) {
         $code = $embed['html'];
         // display the embed code the way you like
     }
