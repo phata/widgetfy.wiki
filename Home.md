@@ -11,14 +11,7 @@ This library is under active development. Changes may break the API interface.
 
 If you want to use in a production environment, please be careful.
 
-
-### Roadmap to 1.0
-
-- [x] Provide easier API interface.
-- [ ] Allow explicitly specify the video output width.
-- [ ] Provide responsive friendly embed.
-- [ ] Review and correct phpdoc comments.
-
+For coming features, please read the [[Roadmap]] page.
 
 Instructions
 ------------
