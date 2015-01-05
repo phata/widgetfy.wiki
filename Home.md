@@ -1,43 +1,35 @@
 Widgetfy
 ========
 
-**Widgetfy** is a PHP library to translate URLs of video sites into the embed / widget.
+**Widgetfy** is a PHP library to translate URLs of video sites into the
+embed / widget.
 
 
-Development
------------
-
-This library is under active development. Changes may break the API interface.
-
-If you want to use in a production environment, please be careful.
-
-For coming features, please read the [[Roadmap]] page.
-
-Instructions
+Example Code
 ------------
 
-### Usage
-
-
-```php     
-
-<?php
+```php
 
 require_once 'PATH/TO/Widgetfy/autoload.php';
+
+// simple setup
 if (($embed = Phata\Widgetfy::translate($link)) != NULL) {
-    $code = $embed['html'];
-    // display the embed code the way you like
+    echo $embed['html'];
 }
 
-?>
+// adjust all video to width 640px, if the source support that
+$options = array('width'=>640);
+if (($embed = Phata\Widgetfy::translate($link, $options)) != NULL) {
+    echo $embed['html'];
+}
 
 ```
 
+For more detailed documentation, please visit our
+[Documentation page on GitHub](https://github.com/Phata/Widgetfy/wiki/Documentation).
 
-### Licence
-
-This file is part of Widgetfy.
-
+Licence
+-----------
 Widgetfy is free software: you can redistribute it and/or modify it under the
 terms of the GNU Lesser General Public License as published by the Free
 Software Foundation, either version 3 of the License, or (at your option) any
