@@ -64,7 +64,8 @@ At the end, the URL are translated by the `Site` or `MediaFile` implementations.
 
 ```php
 $options = array('width'=>640);
-$embed = Phata\Widgetfy\Site\Youtube::translate($url, $options);
+$info = Phata\Widgetfy\Site\Youtube::preprocess(parse_url($url));
+$embed = Phata\Widgetfy\Site\Youtube::translate($info, $options);
 ```
 
 ####Specify the width of different sites
