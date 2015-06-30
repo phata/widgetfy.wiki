@@ -17,14 +17,16 @@ II. Usage
 Your are encouraged to use the `Phata\Widgetfy` shortcut class:
 
 ```php
-$embed = Phata\Widgetfy::translate('http://foobar.com/video/123456');
+use Phata\Widgetfy\Core as Widgetfy;
+$embed = Widgetfy::translate('http://foobar.com/video/123456');
 ```
 
 Most of the sites and video support altering width. You may enforce width to the embed code with an `$options` array:
 
 ```php
+use Phata\Widgetfy\Core as Widgetfy;
 $options = array('width'=>640);
-$embed = Phata\Widgetfy::translate(
+$embed = Widgetfy::translate(
   'http://foobar.com/video/123456', $options
 );
 echo $embed['html'];
