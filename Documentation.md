@@ -14,6 +14,7 @@ In your `composer.json`, added Widgetfy to your requirement
     },
     "some-other-property": "some-other-value",
 }
+```
 
 Then use the command `composer install` normally.
 
