@@ -1,7 +1,29 @@
 I. Installation
--------------------
+===============
 
-To install, just extract the source code to a folder you choose. Then include the `autoload.php` in the package.
+1. Composer
+-----------
+In your `composer.json`, added Widgetfy to your requirement
+
+```json
+{
+    "some-other-property": "some-other-value",
+    "require": {
+        "phata/widgetfy": "1.2",
+        "some-other-property": "some-other-value",
+    },
+    "some-other-property": "some-other-value",
+}
+
+Then use the command `composer install` normally.
+
+For detailed instruction of using `composer`, please see [Packagist Website](https://packagist.org/) or [Composer's Documentation](https://getcomposer.org/doc/).
+
+
+2. Direct install
+-----------------
+
+You may also extract the source code to a folder you choose. Then include the `autoload.php` in the package.
 
 ```php
 require_once 'PATH/TO/Widgetfy/autoload.php';
@@ -10,7 +32,7 @@ Then you can use right the way.
 
 
 II. Usage
-----------
+=========
 
 ###A) Basics
 
