@@ -1,8 +1,8 @@
-I. Installation
-===============
+## I. Installation
 
-1. Composer
------------
+
+### 1. Composer
+
 Use this composer command to install:
 
 ```shell
@@ -12,8 +12,7 @@ composer require phata/widgetfy
 For detailed instruction of using `composer`, please see [Packagist Website](https://packagist.org/) or [Composer's Documentation](https://getcomposer.org/doc/).
 
 
-2. Direct install
------------------
+### 2. Direct install
 
 You may also extract the source code to a folder you choose. Then include the `autoload.php` in the package.
 
@@ -23,10 +22,9 @@ require_once 'PATH/TO/Widgetfy/autoload.php';
 Then you can use right the way.
 
 
-II. Usage
-=========
+## II. Usage
 
-###A) Basics
+### A) Basics
 
 Your are encouraged to use the `Phata\Widgetfy` shortcut class:
 
@@ -49,9 +47,9 @@ echo $embed['html'];
 
 
 
-###B) Advanced
+### B) Advanced
 
-####Site and MedaiFile
+#### Site and MedaiFile
 
 The library is divided into 2 part:
 
@@ -74,7 +72,7 @@ $embed = Phata\Widgetfy\Site::translate($url, $options);
 $url = 'http://foobar.com/files/123456.mp4';
 $embed = Phata\Widgetfy\MediaFile::translate($url, $options);
 ```
-####Using specific Site or MediaFile
+#### Using specific Site or MediaFile
 
 At the end, the URL are translated by the `Site` or `MediaFile` implementations. If you are only interested in 1 class, you may run this directly:
 
@@ -84,7 +82,7 @@ $info = Phata\Widgetfy\Site\Youtube::preprocess(parse_url($url));
 $embed = Phata\Widgetfy\Site\Youtube::translate($info, $options);
 ```
 
-####Specify the width of different sites
+#### Specify the width of different sites
 The `$options` overrides the default options regardless of what the URL is.
 
 If you want to change the option to a specific `Site` or `MediaFile`, you may supply additional `sites` and `mediafiles` options:
@@ -113,17 +111,16 @@ $embed = Phata\Widgetfy::translate($url, $options);
 
 ```
 
-####Other Options
+#### Other Options
 
 For options beyond 'width', please read [Dimension and Options](#dimension_and_options).
 
 
-III. Extending Widgetfy
---------------------------------------
+## III. Extending Widgetfy
 
 You may write your own `Site` or `MediaFile` to extend Widgetfy's functionality.
 
-##A) Implementing new site
+### A) Implementing new site
 
 To write a new `Site`, you can write your own class that implementing the `Phata\Widgetfy\Site\Common` interface. For example,
 
@@ -174,7 +171,7 @@ Phata\Widgetfy\Site::$registry['/www\.foobar\.com/'] = 'FooBar';
 ?>
 ```
 
-##B) Implementing new media file type
+### B) Implementing new media file type
 
 Similarly, you may write your own `MediaFile` class like this:
 
@@ -234,7 +231,7 @@ Not all sites provides `<iframe>` as embed code. And not all embed use 16:9 aspe
 The `Phata\Widgetfy\Dimension` class support render embed dimension with various options.
 
 
-###Common options
+#### Common options
 
   - `width` _mixed_ (Default: FALSE)
 
@@ -253,7 +250,7 @@ The `Phata\Widgetfy\Dimension` class support render embed dimension with various
     Indicates if the site or media file embed support changing width after page loaded. This flag hints how you should generate the embed element.
 
 
-###Scale Model specific options
+#### Scale Model specific options
 
 Depends on the value of `scale_model`, these are some other available options
 
@@ -304,8 +301,7 @@ Depends on the value of `scale_model`, these are some other available options
         The pixel height to use. Implementation must provide this option.
 
 
-IV. Source Code
----------------------------
+## IV. Source Code
 
 Widgetfy follows [PSR-4](http://www.php-fig.org/psr/psr-4/) standard. All classes (except the `Phata\Widgetfy` shortcut) are located in `src` folder.
 
