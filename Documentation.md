@@ -3,20 +3,11 @@ I. Installation
 
 1. Composer
 -----------
-In your `composer.json`, added Widgetfy to your requirement
+Use this composer command to install:
 
-```json
-{
-    "some-other-property": "some-other-value",
-    "require": {
-        "phata/widgetfy": "1.2",
-        "some-other-property": "some-other-value",
-    },
-    "some-other-property": "some-other-value",
-}
+```shell
+composer require phata/widgetfy
 ```
-
-Then use the command `composer install` normally.
 
 For detailed instruction of using `composer`, please see [Packagist Website](https://packagist.org/) or [Composer's Documentation](https://getcomposer.org/doc/).
 
